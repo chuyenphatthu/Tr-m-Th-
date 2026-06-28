@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trạm Thư</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#111;
+  font-family:serif;
+  overflow:hidden;
+}
+
+.envelope{
+  width:260px;
+  height:170px;
+  background:#f5e6c8;
+  position:relative;
+  border-radius:10px;
+  text-align:center;
+  padding-top:80px;
+  cursor:pointer;
+  box-shadow:0 0 25px #d6b56c;
+}
+
+.letter{
+  display:none;
+  background:#fffaf0;
+  width:240px;
+  padding:20px;
+  position:absolute;
+  top:-150px;
+  left:10px;
+  animation:show 1s;
+}
+
+@keyframes show{
+ from{transform:translateY(50px);opacity:0}
+ to{transform:translateY(0);opacity:1}
+}
+
+h2{
+ color:#7a4b22;
+}
+</style>
+</head>
+
+<body>
+
+<div class="envelope" onclick="openLetter()">
+📩
+<h2>Trạm Thư</h2>
+
+<div class="letter" id="letter">
+💌<br>
+Gửi đến bạn,<br><br>
+Có một bức thư đang chờ được mở...
+</div>
+
+</div>
+
+
+<script>
+function openLetter(){
+ document.getElementById("letter").style.display="block";
+}
+</script>
+
+</body>
+</html>
